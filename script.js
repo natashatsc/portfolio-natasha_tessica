@@ -51,6 +51,25 @@ const projects = [
     },
     {
         id: 6,
+        title: "BlueNav",
+        year: "2026",
+        type: "Group Final Project (Human Computer Interaction)",
+        role: "Developer",
+        github: "https://github.com/ariellmn/BlueNav-Project",
+        description: "An AI-powered health catalog and intelligent first-aid navigation mobile app. Built with Flutter, integrating smart triage workflows and user-centered UI/UX design for instant emergency guidance."
+    },
+    {
+        id: 7,
+        title: "CookSnap",
+        year: "2026",
+        type: "Group Final Project (Venture Creation)",
+        role: "Developer",
+        github: "https://github.com/ariellmn/cooksnap",
+        streamlit: "https://cooksnapofficial.netlify.app/",
+        description: "CookSnap is an AI-powered kitchen assistant app that uses computer vision to help users manage food ingredients, reduce waste, and save money and time. Designed in response to common kitchen challenges, such as forgetting expiration dates and letting food spoil, not knowing what to cook with leftover ingredients, and wasting grocery budgets and stock-management time, it suggests recipes based on available ingredients, tracks expiration dates while recommending timely recipes to prevent waste, and enables instant reordering of recipe ingredients through partner supermarkets or local e-grocers."
+    },
+    {
+        id: 8,
         title: "ARKA",
         year: "2026",
         type: "Competition",
