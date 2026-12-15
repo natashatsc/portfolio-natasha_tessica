@@ -83,7 +83,18 @@ const projects = [
         role: "UI/UX",
         github: "https://github.com/Arkkka",
         description: "Arka is an IoT-powered platform that brings motor and cognitive exercises into interactive games for older adults. It connects physical training devices with a caregiver web app, helping nursing homes and hospitals guide sessions, record results, and follow each participant's activity over time."
-    }
+    },
+    {
+        id: 9,
+        title: "Volcanic Seismic Event Classification",
+        year: "2026",
+        type: "Signal Processing Project",
+        role: "Signal Processing & ML Modeling",
+        github: "https://github.com/Dustinedde22/AOLSignalProcessing",
+        streamlit: "https://klasifikasi-seismik.streamlit.app/",
+        ppt: "https://drive.google.com/file/d/1fzkMmu21KWMeC0FxCa3oL9Fmc5Elp2VQ/view?usp=sharing",
+        description: "Volcanic Seismic Event Classification is an end-to-end signal processing and machine learning pipeline designed to automate the identification of volcanic seismic events (Volcano-Tectonic, Long-Period, Tremor, and Tectonic) for early eruption mitigation. Addressing the challenges of non-stationary, noisy seismic waveforms and manual labeling bottlenecks during volcanic crises, the system applies detrending, Tukey windowing, zero-phase Butterworth bandpass filtering (1–10 Hz), and time-frequency feature extraction (RMS, kurtosis, ZCR, spectral centroid, bandwidth, entropy, and band energies). Trained using a class-balanced Random Forest classifier with anti-data leakage cross-validation (achieving a 0.826 macro-F1 score), it is deployed via an interactive Streamlit web application for real-time single or batch CSV signal classification."
+    },
 ];
 
 // RENDER CARDS TO GRID
