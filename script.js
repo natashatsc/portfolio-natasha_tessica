@@ -77,15 +77,6 @@ const projects = [
     },
     {
         id: 8,
-        title: "ARKA",
-        year: "2026",
-        type: "Competition",
-        role: "UI/UX",
-        github: "https://github.com/Arkkka",
-        description: "Arka is an IoT-powered platform that brings motor and cognitive exercises into interactive games for older adults. It connects physical training devices with a caregiver web app, helping nursing homes and hospitals guide sessions, record results, and follow each participant's activity over time."
-    },
-    {
-        id: 9,
         title: "Volcanic Seismic Event Classification",
         year: "2026",
         type: "Signal Processing Project",
